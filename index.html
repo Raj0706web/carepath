@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="Explore nursing, pharmacy and allied health courses and colleges in Jharkhand.">
+  <title>CarePath — Find your college</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CarePath home"><span class="brand-mark">C</span> carepath<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#courses">Courses</a><a href="#colleges">Colleges</a><a href="#about">How it works</a><a class="nav-contact" href="#contact">Talk to us <span>↗</span></a></nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS HERE</div><h1>Find a path<br>that <em>cares.</em></h1><p class="hero-text">Explore healthcare courses and colleges across Jharkhand. Shortlist a college, then contact our team for personal admission assistance.</p><div class="hero-actions"><a class="button button-dark" href="#courses">Explore courses <span>↓</span></a><a class="text-link" href="#colleges">Browse colleges <span>↗</span></a></div><div class="hero-note"><span class="note-icon">✳</span><span>Personal guidance for your<br>healthcare admission journey.</span></div></div>
+      <div class="hero-art"><div class="art-circle"></div><div class="art-label"><span class="label-icon">✳</span><span>Learn with purpose.<br>Care with confidence.</span></div><div class="art-placeholder"><img src="images/contact-profile.jpg" alt="Portrait of the CarePath advisor" fetchpriority="high"></div><div class="art-caption">Here to help you find your path <span>↗</span></div></div>
+      <div class="hero-side-note">JHARKHAND <span>•</span> HEALTHCARE EDUCATION</div>
+    </section>
+    <section class="stats" aria-label="Directory highlights"><div><strong>07</strong><span>COURSE PATHS</span></div><div><strong>01</strong><span>PLACE TO BEGIN</span></div><div><strong>∞</strong><span>WAYS TO MAKE A DIFFERENCE</span></div><p>Good care starts with a good place to learn.</p></section>
+    <section id="courses" class="section courses-section"><div class="section-heading"><div><div class="eyebrow">01 / FIND YOUR DIRECTION</div><h2>Where will care<br><em>take you?</em></h2></div><p>From nursing to pharmacy and physiotherapy, explore a course that matches your interests and ambitions.</p></div><div class="course-grid" id="courseGrid"></div></section>
+    <section id="colleges" class="college-section"><div class="college-inner"><div class="section-heading college-heading"><div><div class="eyebrow">02 / EXPLORE YOUR OPTIONS</div><h2>Colleges, made<br><em>easier to find.</em></h2></div><p>Start with colleges listed in the Indian Nursing Council references you shared. Add more courses and verified college details as you gather them.</p></div><div class="filter-row"><label class="search-box"><span>⌕</span><input id="collegeSearch" type="search" placeholder="Search colleges or districts" aria-label="Search colleges or districts"></label><label class="select-wrap"><span class="sr-only">Filter by course</span><select id="courseFilter"><option value="all">All courses</option></select><span>⌄</span></label><span class="result-count" id="resultCount"></span></div><div id="collegeList" class="college-list"></div><nav class="pagination" id="pagination" aria-label="College list pages"></nav><p class="source-note">Ranchi nursing courses are based on the <a href="https://new.jnrcranchi.com/institution" target="_blank" rel="noopener">Jharkhand Nursing Council institution list</a>. Pharmacy listings were checked against the <a href="https://jharkhandstatepharmacycouncil.com/approved_colleges.php" target="_blank" rel="noopener">Jharkhand State Pharmacy Council</a> and college course pages; BPT and university course listings were checked against official university pages. B.Sc Nursing colleges from your screenshots are retained. Confirm current session approvals and admission availability with the college before applying.</p></div></section>
+    <section id="about" class="steps-section"><div class="eyebrow">03 / YOUR NEXT STEPS</div><h2>A little clarity<br>goes a <em>long way.</em></h2><div class="steps-grid"><article><span>01</span><h3>Choose a course</h3><p>Compare the pathways and find a subject that fits your goals.</p></article><article><span>02</span><h3>Explore colleges</h3><p>Browse colleges in the directory and shortlist the options you like.</p></article><article><span>03</span><h3>Get admission help</h3><p>Contact our team for guidance with your college enquiry and admission process.</p></article></div></section>
+    <section id="contact" class="contact-section"><div class="contact-star">✳</div><div><div class="eyebrow">LET’S TALK ABOUT YOUR NEXT STEP</div><h2>Questions? We’re<br><em>here to help.</em></h2><p>Reach out about courses, colleges and admissions. We’re happy to help you plan your next step.</p><div class="contact-details"><a href="mailto:prestiagrmedicoits@gmail.com"><span class="contact-detail-icon">✉</span><span><small>EMAIL US</small>prestiagrmedicoits@gmail.com</span></a><div class="contact-phone-placeholder"><span class="contact-detail-icon">☎</span><span><small>CALL OR WHATSAPP</small><span class="phone-value">6299235118</span></span></div></div></div><a id="contactLink" class="button button-light" href="mailto:prestiagrmedicoits@gmail.com?subject=Course%20and%20college%20enquiry">Email us <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">C</span> carepath<span class="brand-dot">.</span></a><span>Explore colleges and get admission assistance through our team.</span><a href="mailto:prestiagrmedicoits@gmail.com">prestiagrmedicoits@gmail.com</a><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> CarePath. Your guide to healthcare courses, colleges and admission support.</small></footer>
+</body>
+</html>
